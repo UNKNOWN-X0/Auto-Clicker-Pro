@@ -42,8 +42,8 @@
     "semantic_hash": "7a649b0bd178179d7ca79f9ec1c7f8dd"
   },
   "build.py": {
-    "mtime": 1792756191.7438693,
-    "seen": 1792798369.355448,
+    "mtime": 1798547360.880915,
+    "seen": 1798547472.9979782,
     "ast_hash": "000482c4e7d3da9998711c8aca1d7a1e",
     "semantic_hash": "000482c4e7d3da9998711c8aca1d7a1e"
   },
@@ -54,9 +54,9 @@
     "semantic_hash": ""
   },
   "README.md": {
-    "mtime": 1795076174.2069004,
-    "seen": 1795076490.7517009,
-    "ast_hash": "1760d4b78ac12cf556756ec8e6ddc151",
+    "mtime": 1798547152.667205,
+    "seen": 1798547472.9979851,
+    "ast_hash": "9268fb5b1749a28dfe00f629ca5ecb30",
     "semantic_hash": ""
   },
   "requirements.txt": {
@@ -72,9 +72,9 @@
     "semantic_hash": ""
   },
   ".github/workflows/checks.yml": {
-    "mtime": 1795041163.0860786,
-    "seen": 1795047496.6817589,
-    "ast_hash": "2251705194cf14354c14e5a8ebeb822b",
+    "mtime": 1798547152.5013964,
+    "seen": 1798547472.9979541,
+    "ast_hash": "4b37671bb85b3780fe54863f90e89ea2",
     "semantic_hash": ""
   },
   ".impeccable/config.json": {
@@ -90,8 +90,8 @@
     "semantic_hash": ""
   },
   "tests/test_permissions.py": {
-    "mtime": 1795076155.4489691,
-    "seen": 1795076490.7517,
+    "mtime": 1798547339.4104276,
+    "seen": 1798547472.997983,
     "ast_hash": "5a6108d6306039d7ddaf294722fdcd44",
     "semantic_hash": ""
   },
@@ -99,6 +99,12 @@
     "mtime": 1795076410.1061652,
     "seen": 1795076490.751702,
     "ast_hash": "d9720a04e4b7769d4871bcf840dca0a8",
+    "semantic_hash": ""
+  },
+  "tests/quick.sh": {
+    "mtime": 1798547152.4022481,
+    "seen": 1798547472.9979799,
+    "ast_hash": "09eb340c2015ee280c1b3b452f2cc54b",
     "semantic_hash": ""
   }
 }

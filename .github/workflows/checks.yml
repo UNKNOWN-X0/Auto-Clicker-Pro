@@ -15,9 +15,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: ${{ matrix.python-version }}
-      - name: Unit tests (fake input devices, no display needed)
-        run: python -m unittest discover -s tests
-      - name: Pylint, errors only
-        run: |
-          python -m pip install --upgrade pip pylint
-          pylint --errors-only $(git ls-files '*.py')
+      - name: Install Pylint
+        run: python -m pip install --upgrade pip pylint
+      - name: Quick checks (syntax, unit tests, Pylint errors only)
+        env:
+          PYTHON: python
+        run: tests/quick.sh
