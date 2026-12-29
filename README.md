@@ -51,10 +51,12 @@ The helper installs PyInstaller if needed, then writes the executable to `dist/`
 ## Tests
 
 ```sh
-python -m unittest discover -s tests
+tests/quick.sh
 ```
 
-The tests use fake input devices and do not move or click the real mouse. `.github/workflows/checks.yml` runs them, plus Pylint in errors-only mode, on Python 3.10 and 3.14 for every push and pull request.
+It runs three checks: the syntax of every tracked Python file, the unit tests, then Pylint in errors-only mode. Each check prints PASS or FAIL with its time. It uses `python3`; set `PYTHON` to use another interpreter. When Pylint is not installed (`python3 -m pip install pylint`), that check prints SKIP. Without Bash, run the unit tests alone with `python -m unittest discover -s tests`.
+
+The tests use fake input devices and do not move or click the real mouse. `.github/workflows/checks.yml` runs the same script on Python 3.10 and 3.14 for every push and pull request, and there a missing Pylint fails.
 
 ## Project structure
 
@@ -67,6 +69,7 @@ autoclicker/state.py         Shared runtime state
 autoclicker/dependencies.py  UI and input-library setup
 autoclicker/permissions.py   macOS Accessibility permission check
 build.py                     Local executable packaging helper
+tests/quick.sh               The quick checks, also run by GitHub
 tests/test_engine.py         Engine regression tests
 tests/test_permissions.py    Permission check tests with fake system libraries
 ```
